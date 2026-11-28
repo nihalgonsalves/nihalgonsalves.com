@@ -4,6 +4,7 @@
 	"editor.codeActionsOnSave": {
 		"source.fixAll.oxc": "always"
 	},
+	"js/ts.tsdk.path": "node_modules/typescript",
 	"oxc.typeAware": true,
 	"files.associations": {
 		"*.css": "tailwindcss"

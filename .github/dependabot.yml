@@ -7,6 +7,8 @@ updates:
     cooldown:
       default-days: 7
     versioning-strategy: increase
+    allow:
+      - dependency-type: all
     groups:
       all:
         patterns:

@@ -1,0 +1,9 @@
+{
+	"$schema": "node_modules/knip/schema.json",
+	"tags": ["-lintignore"],
+	"ignoreExportsUsedInFile": true,
+	"entry": ["src/pages.gen.ts!"],
+	"vite": {
+		"config": ["waku.config.{js,mjs,ts,cjs,mts,cts}"]
+	}
+}

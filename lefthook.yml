@@ -6,9 +6,11 @@ pre-commit:
   commands:
     oxlint:
       glob: "*.{js,ts,jsx,tsx}"
-      run: node --run lint -- --no-error-on-unmatched-pattern {staged_files}
+      run: node --run lint:oxlint -- --no-error-on-unmatched-pattern {staged_files}
       stage_fixed: true
     oxfmt:
       glob: "*.{js,ts,jsx,tsx,html,css,json,yaml,md}"
       run: node --run format -- --no-error-on-unmatched-pattern {staged_files}
       stage_fixed: true
+    knip:
+      run: node --run lint:knip
