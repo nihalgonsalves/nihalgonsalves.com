@@ -1,4 +1,29 @@
-/RSC/*
-  X-Robots-Tag: noindex
+# Static files, incl. prerendered pages
+# Worker responses use src/middleware/csp.ts
+# Prerendered pages get the rest of their CSP from a <meta> (plugins/csp-hashes.ts)
+/*
+  Content-Security-Policy: frame-ancestors 'none'
+  Cross-Origin-Embedder-Policy: credentialless
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Resource-Policy: same-origin
+  Origin-Agent-Cluster: ?1
+  Permissions-Policy: accelerometer=(), autoplay=(), browsing-topics=(), camera=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), hid=(), idle-detection=(), local-fonts=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), publickey-credentials-get=(), screen-wake-lock=(), serial=(), usb=(), xr-spatial-tracking=()
+  Referrer-Policy: strict-origin-when-cross-origin
+  Strict-Transport-Security: max-age=63072000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+# Non-documents: only matters if opened directly
 /assets/*
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'none'; frame-ancestors 'none'; sandbox
   Cache-Control: public, max-age=31536000, immutable
+# embeddable elsewhere
+/images/*
+  ! Content-Security-Policy
+  ! Cross-Origin-Resource-Policy
+  Content-Security-Policy: default-src 'none'; frame-ancestors 'none'; sandbox
+  Cross-Origin-Resource-Policy: cross-origin
+/RSC/*
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'none'; frame-ancestors 'none'; sandbox
+  X-Robots-Tag: noindex
