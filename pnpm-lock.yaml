@@ -189,8 +189,8 @@ importers:
         specifier: 5.3.1
         version: 5.3.1
       hono:
-        specifier: 4.13.23
-        version: 4.13.23
+        specifier: 4.13.26
+        version: 4.13.26
       lucide-react:
         specifier: 1.88.0
         version: 1.88.0(@types/react@19.3.3)(react@19.3.1)
@@ -2284,8 +2284,8 @@ packages:
   hast-util-whitespace@3.0.0:
     resolution: {integrity: sha512-88JUN06ipLwsnv+dVn+OIYOvAuvBMy/Qoi6O7mQHxdPXpjy+Cd6xRkWwux7DKO+4sYILtLBRIKgsdpS2gQc7qw==}
 
-  hono@4.13.23:
-    resolution: {integrity: sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg==}
+  hono@4.13.26:
+    resolution: {integrity: sha512-VHFrQfA69ha3J0bpxZ0P0GgoKVv6vMH6kmhYC5jmWfRrDt3z5GspR7UrCSyDAc63reI9VvsfdWvPUXjzNU3xYQ==}
     engines: {node: '>=16.9.0'}
 
   humanize-ms@1.2.1:
@@ -3324,9 +3324,9 @@ snapshots:
 
   '@fontsource-variable/inter@5.3.1': {}
 
-  '@hono/node-server@2.1.11(hono@4.13.23)':
+  '@hono/node-server@2.1.11(hono@4.13.26)':
     dependencies:
-      hono: 4.13.23
+      hono: 4.13.26
 
   '@img/colour@1.1.0': {}
 
@@ -4645,7 +4645,7 @@ snapshots:
     dependencies:
       '@types/hast': 3.0.5
 
-  hono@4.13.23: {}
+  hono@4.13.26: {}
 
   humanize-ms@1.2.1:
     dependencies:
@@ -5693,11 +5693,11 @@ snapshots:
 
   waku@1.0.0-rc.5(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(oxc-transform-react@0.158.0)(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.113.0(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.34)(sharp@0.35.5(@types/node@26.6.11))))(react@19.3.1)(terser@5.51.4)(yaml@2.9.1):
     dependencies:
-      '@hono/node-server': 2.1.11(hono@4.13.23)
+      '@hono/node-server': 2.1.11(hono@4.13.26)
       '@vitejs/plugin-react': 6.3.1(oxc-transform-react@0.158.0)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
       '@vitejs/plugin-rsc': 0.5.41(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.113.0(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.34)(sharp@0.35.5(@types/node@26.6.11))))(react@19.3.1)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
       dotenv: 18.0.9
-      hono: 4.13.23
+      hono: 4.13.26
       magic-string: 1.4.5
       picocolors: 1.1.1
       react: 19.3.1
